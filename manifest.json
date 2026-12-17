@@ -1,0 +1,95 @@
+{
+  "source_dir": "<repo>/skill/zh",
+  "frontmatter": {
+    "name": "customer-profile-analysis",
+    "description": "该skill用于帮助用户进行用户画像分析，以及提供营销建议。当用户需要圈定或校验目标客群、判断\"以为的主力客群是否跑偏\"、或持有客户/订单/问卷数据需要据此识别真实客群时使用。先用通俗三选项确认是否有销售数据、是否愿意提供：无数据/不愿提供时，先确认产品，再用选择式引导提问链让客户一步步推导出客群（含使用场景与核心痛点），锚点取客户基本盘而非最近一单；愿提供时上传后五步分析识别真实客群。每轮问答后附反思与剩余轮次进度，最终输出带置信度标签的画像、结合具体产品的营销建议实例、以及带脱敏要求的复诊动作。触发词：客群分析、目标客群、用户画像、主力客群、客群跑偏、谁在买、营销建议。",
+    "extra_keys": [
+      "agent_created"
+    ]
+  },
+  "counts": {
+    "total": 9,
+    "translatable": 9,
+    "cautious": 0,
+    "frozen": 0,
+    "dotfiles": 0,
+    "outside_whitelist": 0
+  },
+  "dotfiles": [],
+  "outside_whitelist": [],
+  "danger": [],
+  "files": [
+    {
+      "path": "SKILL.md",
+      "layer": "translatable",
+      "action": "translate_body_keep_frontmatter",
+      "reason": "技能主文档",
+      "sha256": "3116bc5939b01f022707c63044d85bbee82156f75895616b945321d89e4c42d2",
+      "bytes": 21573
+    },
+    {
+      "path": "preferences.md",
+      "layer": "translatable",
+      "action": "translate",
+      "reason": "Markdown 文档",
+      "sha256": "d772eb38b6c9dc779da6535876b28197720ed2970ffde0f8818662a9c0b269e7",
+      "bytes": 4982
+    },
+    {
+      "path": "references/B2五步分析.md",
+      "layer": "translatable",
+      "action": "translate",
+      "reason": "参考文档",
+      "sha256": "dec7e67a16f519fdb46f3482c1c967281a9d6c56e53ca36a63820c95016361a5",
+      "bytes": 4461
+    },
+    {
+      "path": "references/引导式提问链与三分分流.md",
+      "layer": "translatable",
+      "action": "translate",
+      "reason": "参考文档",
+      "sha256": "17aceab66321dcc8799d36d062f1d7f99057730173527d41fa252e46955737f0",
+      "bytes": 17488
+    },
+    {
+      "path": "references/校准反问工具箱.md",
+      "layer": "translatable",
+      "action": "translate",
+      "reason": "参考文档",
+      "sha256": "5b5f35b413127c0e5638e4c2cba584e4913435717ecee3ab2e334da4e41b3f05",
+      "bytes": 10364
+    },
+    {
+      "path": "references/每轮反思与轮次进度.md",
+      "layer": "translatable",
+      "action": "translate",
+      "reason": "参考文档",
+      "sha256": "5a5e028e19b4f46673a8980a141eeeff980efa932e559ab7fdf7edfd5d4a1245",
+      "bytes": 5327
+    },
+    {
+      "path": "references/画像字段与置信度.md",
+      "layer": "translatable",
+      "action": "translate",
+      "reason": "参考文档",
+      "sha256": "a865e30840949ed74a89da36ca7ab8eb5237f907dcb493064cbf5a5b871cafa6",
+      "bytes": 3796
+    },
+    {
+      "path": "references/营销建议与复诊.md",
+      "layer": "translatable",
+      "action": "translate",
+      "reason": "参考文档",
+      "sha256": "8a4990a25a3e3d91953b5421a1f64c0929f01e730d2e1019c4ec5fb4eda94e0c",
+      "bytes": 12104
+    },
+    {
+      "path": "商用说明.md",
+      "layer": "translatable",
+      "action": "translate",
+      "reason": "Markdown 文档",
+      "sha256": "a2ad8e30b8666ef66c340fa569d6044546e18b919e91b8a0d35c35466f30f518",
+      "bytes": 1593
+    }
+  ]
+}
